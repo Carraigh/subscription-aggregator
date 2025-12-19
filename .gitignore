@@ -1,0 +1,33 @@
+# Binaries
+/app
+/bin/
+*.exe
+*.out
+
+# Logs
+*.log
+
+# Local env
+.env
+.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Coverage
+coverage.out
+coverage.html
+
+# Temporary files
+tmp/
+temp/
+
+# Docker
+.dockerignore
+
+# Generated docs
+docs/
+!docs/swagger/
